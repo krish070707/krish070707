@@ -9,7 +9,7 @@ I build Android apps, train machine learning models and wire up IoT devices.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1F5FD6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-kanth-mallick-09b48a3a2/)
 [![Email](https://img.shields.io/badge/Email-D7263D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kanth100mallick@gmail.com)
 
-<img src="./stats.svg" alt="7.65 CGPA, 4 projects built, 3 languages spoken" width="100%">
+<img src="./stats-v3.svg" alt="7.67 CGPA, 4 projects built, 4 languages spoken" width="100%">
 
 </div>
 
